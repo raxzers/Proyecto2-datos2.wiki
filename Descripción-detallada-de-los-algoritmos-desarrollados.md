@@ -1,4 +1,6 @@
-a estrellla
+# A asterisco
+Con la matriz generada por el jugador este algoritmo encuentra la ruta más corta desde el punto inicial hasta el punto final, por el cual las criaturas del juego se moverán para llegar a la salida del laberinto dando como resultado las celdas de la matriz por la cual tiene que moverse el objeto.
+
 # Maze backtracking 
 
 Una matriz de enteros donde el 1 representa el paso libre y el 0 representa bloqueo este algoritmo comenzará a moverse desde el punto inicial hasta el punto final, previamente, dado, apartes este crea una matriz de valores booleanos dónde guarda sí el punto en esa matriz ya ha sido visitado. El funcionamiento comienza moviéndose hacia las cuatro direcciones y sí se topa con un obstáculo en las cuatro direcciones se devuelve un espacio e intenta a moverse a las otras tres direcciones y así ejecutará este proceso hasta encontrar la salida o no. 
