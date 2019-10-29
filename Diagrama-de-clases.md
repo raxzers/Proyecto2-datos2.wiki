@@ -1,1 +1,1 @@
-imagen
+![Blank Diagram - Página 2(1)](https://user-images.githubusercontent.com/22160415/67734784-a4c9af80-f9c7-11e9-893d-920a33c11629.jpeg)
